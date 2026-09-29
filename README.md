@@ -24,9 +24,9 @@
 ## 📌 Projects
 Here are some of my projects:
 
-- 🔹 Student Management System (C)
-- 🔹 C Practice Programs
-- 🔹 (Add more as you build)
+- 🔹 ArgusDB
+- 🔹 Basic Javascript Projects
+  
 
 ---
 
