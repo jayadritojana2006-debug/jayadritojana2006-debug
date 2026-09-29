@@ -1,7 +1,7 @@
 # Hi, I'm Jayadrito 👋
 
 🎓 Student | 💻 Aspiring Developer  
-🌱 Currently learning: C, C++, DSA, Web Development  
+🌱 Currently learning: C, C++,Python, DSA, Web Development  
 🚀 Goal: To become a skilled software developer  
 
 ---
@@ -15,9 +15,9 @@
 ---
 
 ## 🛠️ Skills
-- Programming: C, C++ (learning)
+- Programming: C, C++ , Python , Java 
 - Tools: Git, GitHub
-- Currently Learning: JavaScript, React
+- Currently Learning: JavaScript, React ,TypeScript
 
 ---
 
